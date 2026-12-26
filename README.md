@@ -1,3 +1,5 @@
+> **Moved:** Keygate now lives in the monorepo at https://github.com/NexaForgeLabs/keygate — this repo is archived, full history preserved there.
+
 # keygate-client
 
 [![CI](https://github.com/TeethakingBuilds/keygate-client/actions/workflows/node.yml/badge.svg)](https://github.com/TeethakingBuilds/keygate-client/actions/workflows/node.yml)
